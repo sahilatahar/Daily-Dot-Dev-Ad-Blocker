@@ -7,6 +7,30 @@ function removeUnwantedArticles() {
 			article.style.display = "none";
 		}
 	});
+
+	// Specifically hide the "Daily.dev for Business" and "Plus" promotional cards/links
+	const promoLinks = document.querySelectorAll(
+		'a[href*="r.daily.dev/business"], a[href*="/plus"]',
+	);
+	promoLinks.forEach((link) => {
+		// Hide the wrapping article card if it exists in the feed, otherwise hide the button/link itself
+		const container = link.closest("article") || link;
+		container.style.display = "none";
+	});
+
+	// Hide specific buttons or links based on their text (e.g., "Ads dashboard")
+	// We check buttons, links, and list items, since the text might be nested inside a span
+	const interactiveElements = document.querySelectorAll(
+		'button, a, div[role="button"], li',
+	);
+	interactiveElements.forEach((el) => {
+		if (
+			el.textContent &&
+			el.textContent.toLowerCase().includes("ads dashboard")
+		) {
+			el.style.display = "none";
+		}
+	});
 }
 
 // We need to wait for the DOM to be ready before running the DOM cleanup

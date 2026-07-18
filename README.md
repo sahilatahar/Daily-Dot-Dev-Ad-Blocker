@@ -4,7 +4,7 @@
   <img src="icon.svg" width="128" height="128" alt="Daily.dev Ad Blocker Logo">
 </p>
 
-A lightweight Chrome extension designed to cleanly hide the ad/promotional post cards in your Daily.dev feed.
+A lightweight Chrome extension designed to cleanly hide ad/promotional post cards, premium upgrade buttons, and ad dashboards. This is intended to keep the UI simple and basic for someone who just wants to read articles, will never buy premium, and does not need any Daily.dev API access.
 
 > **Disclaimer & Support:**
 > This extension merely blocks the ad API request from the client-side and hides the visual cards in the DOM. It does **nothing** related to the server, so it is completely harmless and OK to use. I am a huge supporter and active user of Daily.dev, but I personally found the injected ad cards unnecessary for my daily workflow, which is why I created this to hide them.
@@ -13,6 +13,7 @@ A lightweight Chrome extension designed to cleanly hide the ad/promotional post 
 
 ## Features
 
+- **UI Cleanup:** Hides premium upgrade buttons, "Daily.dev for Business" cards, and "Ads dashboard" links to keep the interface purely focused on your feed.
 - **Zero Retries:** Silently redirects the ad API call to a local mock file, preventing infinite network fetch retries and saving your bandwidth.
 - **React-Safe:** Hides ad components gracefully using CSS to prevent Next.js/React Virtual DOM crashes.
 - **Ultra-lightweight:** No heavy dependencies, relying entirely on native Chrome Manifest V3 APIs.
