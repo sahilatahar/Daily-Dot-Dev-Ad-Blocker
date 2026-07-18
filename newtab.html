@@ -1,13 +1,127 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
-<head>
-    <meta charset="utf-8">
-    <title>Daily.dev</title>
-    <script>
-        // Instantly redirect the new tab to the web version of Daily.dev
-        window.location.replace("https://app.daily.dev/");
-    </script>
-</head>
-<body>
-</body>
+	<head>
+		<meta charset="utf-8" />
+		<title>Daily.dev Ad Blocker Setup</title>
+		<style>
+			body {
+				background-color: #000;
+				color: #fff;
+				font-family:
+					system-ui,
+					-apple-system,
+					sans-serif;
+				display: flex;
+				flex-direction: column;
+				align-items: center;
+				justify-content: center;
+				height: 100vh;
+				margin: 0;
+				text-align: center;
+			}
+			.container {
+				max-width: 600px;
+				padding: 40px;
+				background: #111;
+				border-radius: 20px;
+				box-shadow: 0 10px 40px rgba(0, 0, 0, 0.8);
+				border: 1px solid #333;
+			}
+			h1 {
+				margin-top: 0;
+				color: #fff;
+			}
+			p {
+				color: #aaa;
+				font-size: 1.1em;
+				line-height: 1.5;
+			}
+			.highlight {
+				color: #ff3b30;
+				font-weight: bold;
+			}
+			.btn {
+				display: inline-block;
+				margin-top: 25px;
+				padding: 14px 28px;
+				background-color: #fff;
+				color: #000;
+				border-radius: 8px;
+				font-weight: bold;
+				font-size: 1.1em;
+				cursor: pointer;
+				border: none;
+				transition: transform 0.2s;
+			}
+			.btn:hover {
+				transform: scale(1.05);
+			}
+		</style>
+	</head>
+	<body>
+		<div class="container" id="onboarding">
+			<svg
+				width="80"
+				height="80"
+				viewBox="0 0 128 128"
+				style="margin-bottom: 20px"
+			>
+				<defs>
+					<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+						<stop offset="0%" stop-color="#2a2a2a" />
+						<stop offset="100%" stop-color="#111111" />
+					</linearGradient>
+				</defs>
+				<rect
+					x="4"
+					y="4"
+					width="120"
+					height="120"
+					rx="28"
+					fill="url(#bg)"
+				/>
+				<text
+					x="64"
+					y="85"
+					font-family="system-ui, -apple-system, sans-serif"
+					font-size="72"
+					font-weight="800"
+					fill="white"
+					text-anchor="middle"
+				>
+					d.
+				</text>
+				<circle cx="96" cy="32" r="24" fill="#FF3B30" />
+				<circle
+					cx="96"
+					cy="32"
+					r="20"
+					fill="transparent"
+					stroke="white"
+					stroke-width="4"
+				/>
+				<line
+					x1="82"
+					y1="18"
+					x2="110"
+					y2="46"
+					stroke="white"
+					stroke-width="4"
+					stroke-linecap="round"
+				/>
+			</svg>
+			<h1>Welcome to Ad-Free Daily.dev!</h1>
+			<p>To make this work seamlessly, Chrome needs your permission.</p>
+			<p>
+				Please click <span class="highlight">"Keep it"</span> or
+				<span class="highlight">"Keep changes"</span> in the browser
+				prompt (usually at the top right) to set this as your default
+				ad-free home.
+			</p>
+			<button class="btn" id="continueBtn">
+				I've clicked it, continue!
+			</button>
+		</div>
+		<script src="newtab.js"></script>
+	</body>
 </html>

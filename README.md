@@ -13,6 +13,7 @@ A lightweight Chrome extension designed to cleanly hide ad/promotional post card
 
 ## Features
 
+- **New Tab Redirection:** The extension automatically sets itself as your default New Tab page and instantly redirects you to the Daily.dev website. The UI remains exactly the same, but this allows the extension to successfully block the APIs, ads, and premium buttons!
 - **UI Cleanup:** Hides premium upgrade buttons, "Daily.dev for Business" cards, and "Ads dashboard" links to keep the interface purely focused on your feed.
 - **Zero Retries:** Silently redirects the ad API call to a local mock file, preventing infinite network fetch retries and saving your bandwidth.
 - **React-Safe:** Hides ad components gracefully using CSS to prevent Next.js/React Virtual DOM crashes.
