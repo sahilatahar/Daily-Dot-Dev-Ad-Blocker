@@ -1,0 +1,33 @@
+# Daily.dev Ad Blocker
+
+<p align="center">
+  <img src="icon.svg" width="128" height="128" alt="Daily.dev Ad Blocker Logo">
+</p>
+
+A lightweight Chrome extension designed to cleanly hide the ad/promotional post cards in your Daily.dev feed.
+
+> **Disclaimer & Support:**
+> This extension merely blocks the ad API request from the client-side and hides the visual cards in the DOM. It does **nothing** related to the server, so it is completely harmless and OK to use. I am a huge supporter and active user of Daily.dev, but I personally found the injected ad cards unnecessary for my daily workflow, which is why I created this to hide them.
+>
+> If you love Daily.dev and want to support the developers, I highly encourage you to **purchase their Premium subscription**! Premium not only removes ads officially but also unlocks advanced features and gives you even more API access.
+
+## Features
+
+- **Zero Retries:** Silently redirects the ad API call to a local mock file, preventing infinite network fetch retries and saving your bandwidth.
+- **React-Safe:** Hides ad components gracefully using CSS to prevent Next.js/React Virtual DOM crashes.
+- **Ultra-lightweight:** No heavy dependencies, relying entirely on native Chrome Manifest V3 APIs.
+
+## How to Install (Chrome / Edge / Brave)
+
+1. Download or clone this repository to your local machine.
+2. Open your browser and navigate to the extensions page:
+    - Chrome / Brave: `chrome://extensions/`
+    - Edge: `edge://extensions/`
+3. Turn on **Developer mode** (usually a toggle in the top right corner).
+4. Click the **Load unpacked** button.
+5. Select the folder containing these extension files.
+6. Refresh your Daily.dev tab or open a new tab. The ads will be hidden automatically!
+
+## License
+
+This project is open-sourced under the **GNU General Public License v3.0 (GPLv3)** - see the [LICENSE](LICENSE) file for details. This ensures that any modified versions of this extension must also remain open source.

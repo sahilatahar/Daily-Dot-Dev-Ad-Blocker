@@ -1,0 +1,46 @@
+{
+	"manifest_version": 3,
+	"name": "Daily.dev Ad Blocker",
+	"version": "1.0",
+	"description": "Blocks ad post API requests on daily.dev and its extension.",
+	"permissions": [
+		"declarativeNetRequest",
+		"declarativeNetRequestWithHostAccess"
+	],
+	"host_permissions": ["*://*.daily.dev/*"],
+	"declarative_net_request": {
+		"rule_resources": [
+			{
+				"id": "ruleset_1",
+				"enabled": true,
+				"path": "rules.json"
+			}
+		]
+	},
+	"content_scripts": [
+		{
+			"matches": ["*://*.daily.dev/*", "*://daily.dev/*"],
+			"js": ["content.js"],
+			"run_at": "document_start"
+		}
+	],
+	"icons": {
+		"16": "icon.svg",
+		"48": "icon.svg",
+		"128": "icon.svg"
+	},
+	"action": {
+		"default_icon": {
+			"16": "icon.svg",
+			"48": "icon.svg",
+			"128": "icon.svg"
+		},
+		"default_title": "Daily.dev Ad Blocker"
+	},
+	"web_accessible_resources": [
+		{
+			"resources": ["mock.json"],
+			"matches": ["*://*.daily.dev/*", "*://daily.dev/*"]
+		}
+	]
+}
