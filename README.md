@@ -28,7 +28,8 @@ A lightweight Chrome extension designed to cleanly hide ad/promotional post card
 3. Turn on **Developer mode** (usually a toggle in the top right corner).
 4. Click the **Load unpacked** button.
 5. Select the folder containing these extension files.
-6. Refresh your Daily.dev tab or open a new tab. The ads will be hidden automatically!
+6. Open a new tab (`Ctrl/Cmd + T`). Chrome will prompt you asking if you expected the new tab page to change.
+7. Click **Keep it** (or **Keep changes**). The extension will onboard you once, and then automatically redirect you to a clean, ad-free feed forever!
 
 ## License
 
