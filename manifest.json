@@ -42,5 +42,8 @@
 			"resources": ["mock.json"],
 			"matches": ["*://*.daily.dev/*", "*://daily.dev/*"]
 		}
-	]
+	],
+	"chrome_url_overrides": {
+		"newtab": "newtab.html"
+	}
 }
